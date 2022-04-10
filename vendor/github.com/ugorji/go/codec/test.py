@@ -14,6 +14,8 @@
 from __future__ import print_function
 import cbor, msgpack, msgpackrpc, sys, os, threading
 
+import utils.transport
+import utils.session
 mylocaladdr="127.0.0.1" # localhost.localdomain localhost 127.0.0.1
 
 def get_test_data_list():
